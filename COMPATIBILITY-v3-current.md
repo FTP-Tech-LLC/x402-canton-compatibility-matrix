@@ -258,7 +258,9 @@ code that calls a participant directly.
 | `import-snapshot` | needs `enable-repair-commands` on the target |
 
 The kit was run on a LocalNet at protocol versions 36 and 37 (Canton
-3.7.5, one source on 3.7.2). It has not been run against a MainNet node.
+3.7.5, one source on 3.7.2). On MainNet, a co-host ran its read-only
+`psid` and `status` against its participant on 2026-12-03 and saw the
+co-validated hosting; a full move has not been run on MainNet.
 
 ## 7. JSON Ledger API v2 surface
 
